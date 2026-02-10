@@ -5,14 +5,14 @@
     'category': 'Point of Sale',
     'summary': """
             Quickly manage order lines in POS with a one-click remove option.  
-            Add a cross icon for deleting items instantly and a "Clear All" button to reset orders.  
+            Add a cross icon for deleting items instantly and a "Delete All" button to reset orders.  
             Boost cashier efficiency, speed up checkout, and reduce errors in retail POS.
             PO system,PO management,order receipt,po software,po mangement software,point of sale system,remove product,order cancel,sales order tracking software,ordercounter pos,order management system,retail pos system,remove item,delete line,remove order,point of sale software,retail pos,best point of sale system,retail pos software,top pos systems for retail,order system,pos billing software,delete object online
     """,
 
     'description': """
             Quickly manage order lines in POS with a one-click remove option.  
-            Add a cross icon for deleting items instantly and a "Clear All" button to reset orders.  
+            Add a cross icon for deleting items instantly and a "Delete All" button to reset orders.  
             Boost cashier efficiency, speed up checkout, and reduce errors in retail POS.
             PO system,PO management,order receipt,po software,po mangement software,point of sale system,remove product,order cancel,sales order tracking software,ordercounter pos,order management system,retail pos system,remove item,delete line,remove order,point of sale software,retail pos,best point of sale system,retail pos software,top pos systems for retail,order system,pos billing software,delete object online
     """,
